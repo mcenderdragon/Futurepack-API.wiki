@@ -25,5 +25,5 @@ This is accesible through the global `futurepack` inside the scripts.
 -- neonindustrial                                                                                                   
 --- add(ItemStack out, Ingredient[] in, int support);                                                              
 --- remove(ItemStack[] in);                                                                                      
--- zentrifuge
---- add(ItemStack[] out, Ingredient in, int support);                                                                  --- remove(ItemStack in);
+-- zentrifuge                                                                                                                                                                                                         
+--- add(ItemStack[] out, Ingredient in, int support);                                                                                                                                                                                                                                                                                                                                              --- remove(ItemStack in);                                                                                                                                                                                                                                                                            
