@@ -12,19 +12,18 @@ This is accesible through the global `futurepack` inside the scripts.
 
 ***
 
-`-futurepack\`
-`--assembly\`
-`---add(ItemStack output, Ingedient[] input)\`
-`---remove(ItemStack[] input)                                                                                          `
-`--crushing                                                                                                            `
-`---add(ItemStack out, Ingredient in);                                                                                 `
-`---remove(IItemStack in);                                                                                             `
-`--indsutrial                                                                                                          `
-`---add(ItemStack out, Ingredient[] in);                                                                               `
-`---remove(ItemStack[] in);                                                                                            `
-`--neonindustrial                                                                                                      `
-`---add(ItemStack out, Ingredient[] in, int support);                                                                  `
-`---remove(ItemStack[] in);                                                                                            `
-`--zentrifuge                                                                                                          `
-`---add(ItemStack[] out, Ingredient in, int support);                                                                  `
-`---remove(ItemStack in);                                                                                              `
+- futurepack
+-- assembly
+--- add(ItemStack output, Ingedient[] input)
+--- remove(ItemStack[] input)                                                       
+-- crushing                                                                                         
+--- add(ItemStack out, Ingredient in);                                                                     
+--- remove(IItemStack in);                                                                                   
+-- indsutrial                                                                      
+--- add(ItemStack out, Ingredient[] in);                                                                           
+--- remove(ItemStack[] in);                                                                                          
+-- neonindustrial                                                                                                   
+--- add(ItemStack out, Ingredient[] in, int support);                                                              
+--- remove(ItemStack[] in);                                                                                      
+-- zentrifuge
+--- add(ItemStack[] out, Ingredient in, int support);                                                                  --- remove(ItemStack in);
