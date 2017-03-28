@@ -12,9 +12,9 @@ This is accesible through the global `futurepack` inside the scripts.
 
 ***
 
-`-futurepack                                                                                                           `
-`--assembly                                                                                                            `
-`---add(ItemStack output, Ingedient[] input)                                                                           `
+`-futurepack\`
+`--assembly\`
+`---add(ItemStack output, Ingedient[] input)\`
 `---remove(ItemStack[] input)                                                                                          `
 `--crushing                                                                                                            `
 `---add(ItemStack out, Ingredient in);                                                                                 `
