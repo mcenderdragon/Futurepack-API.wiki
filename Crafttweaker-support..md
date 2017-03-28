@@ -12,7 +12,7 @@ This is accesible through the global `futurepack` inside the scripts.
 
 ***
 
-- futurepack
+-futurepack
 -- assembly
 --- add(ItemStack output, Ingedient[] input)
 --- remove(ItemStack[] input)                                                       
