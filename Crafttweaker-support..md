@@ -7,10 +7,12 @@ You can add and remove (and therefor edit) recipes from:
 * Zentrifuge
 
 
-
 This is accesible through the global `futurepack` inside the scripts.
 
--futurepack
+
+***
+
+`-futurepack
 --assembly
 ---add(ItemStack output, Ingedient[] input)
 ---remove(ItemStack[] input)
@@ -25,4 +27,4 @@ This is accesible through the global `futurepack` inside the scripts.
 ---remove(ItemStack[] in);
 --zentrifuge
 ---add(ItemStack[] out, Ingredient in, int support);
----remove(ItemStack in);
+---remove(ItemStack in);`
