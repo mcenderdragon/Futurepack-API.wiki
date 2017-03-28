@@ -43,4 +43,4 @@ This is accesible through the global `futurepack` inside the scripts.
 ---add(ItemStack[] out, Ingredient in, int support);
 
 ---remove(ItemStack in);
-`
+`* * * lol
