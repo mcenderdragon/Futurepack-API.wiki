@@ -2,4 +2,4 @@ Futurepack is a mod (modification built on "Minecraft forge":https://files.minec
 
 ---
 
-For more information visit "Blocks":http://todo/, "Items":https://todo/, and "research":http://todo/.
+For more information visit "Blocks":https://github.com/mcenderdragon/Futurepack-API/wiki/Blocks, "Items":https://github.com/mcenderdragon/Futurepack-API/wiki/Items, "Research":https://github.com/mcenderdragon/Futurepack-API/wiki/Research, and "Crafttweaker support":https://github.com/mcenderdragon/Futurepack-API/wiki/Crafttweaker-support.
