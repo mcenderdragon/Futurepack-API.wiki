@@ -94,3 +94,34 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
         @param <b>output</b> (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
 </details>
+
+---
+
+*Researches*
+
+<details>
+    <summary><code>futurepack.research.addResearchFile(<file>)</code></summary>
+    <samp>
+        @param <b>file</b> (String) - Are path to a json file conataing an array from JsonObjects.<br>
+    </samp>
+    <br>
+    Example Json (if not required then optional):
+<pre><code>
+{
+	"id":"util",								#required- the intenral name
+	"x":-1,									#required- x postion in gui
+	"y":0,									#required- y position in gui
+	"parents":["techtabel",...],						#the parent of this reaserch, can start wich "achievement." to add achievement as condition
+	"icon":{"name":"fp:spaceship", "meta":"<spaceship.IronStick>"},		#required- an item stack displayed as icon
+	"page": "base",								#the research page this research is on (base,story, chips, deco, logistic, energy, production, space, tools)
+	"enables":[{"name":"fp:spaceship", "meta":"<spaceship.IronStick>"},...],# item stacks that will craftable/useable after this is obtained by a player
+	"need":[],								# the itemsacks needed inside the researcher
+	"level": 3,								# a number representing the tier lvl of this
+	"time": 8000,		
+	"neon": 80000,
+	"support": 256,
+	"expLvl": 150,
+	"visibilityLevel": 0							# 0=always visible, 1=visible if researchable, 2=visible if researched
+}
+</code></pre>
+</details>
