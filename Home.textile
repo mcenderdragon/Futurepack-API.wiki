@@ -1,0 +1,5 @@
+Futurepack is a mod (modification built on "Minecraft forge":https://files.minecraftforge.net/), designed to add futuristic elements to the game Minecraft. 
+
+---
+
+For more information visit "Blocks":http://todo/, "Items":https://todo/, and "research":http://todo/.
