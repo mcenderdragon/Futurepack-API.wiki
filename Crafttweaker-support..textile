@@ -1,6 +1,6 @@
-Futurepack natively supports "CraftTweaker":https://minecraft.curseforge.com/projects/crafttweaker in Futurepack 24.2.218 and above.  Click to expand the documentation for each device.
+*Futurepack natively supports "CraftTweaker":https://minecraft.curseforge.com/projects/crafttweaker in Futurepack 24.2.218 and above.  Click to expand the documentation for each device.*
  
-*Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge.com/projects/mtlib to work properly.*
+Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge.com/projects/mtlib to work properly.
  
 ---
  
@@ -93,4 +93,4 @@ Futurepack natively supports "CraftTweaker":https://minecraft.curseforge.com/pro
     <samp>
         @param output (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.
     </samp>
-</details>                                                                                                                                                                                                                                                                     
+</details>
