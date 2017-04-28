@@ -97,12 +97,12 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 
 ---
 
-*Researches*
+*Researches (24.2.145 and above)*
 
 <details>
     <summary><code>futurepack.research.addResearchFile(<file>)</code></summary>
     <samp>
-        @param <b>file</b> (String) - Are path to a json file conataing an array from JsonObjects.<br>
+        @param <b>file</b> (String) - A path to a json file conataing an array from JsonObjects.<br>
     </samp>
     <br>
     Example Json (if not required then optional):
