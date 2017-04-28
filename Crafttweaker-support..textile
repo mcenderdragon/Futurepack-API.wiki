@@ -102,21 +102,21 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 <details>
     <summary><code>futurepack.research.addResearchFile(<file>)</code></summary>
     <samp>
-        @param <b>file</b> (String) - A path to a json file conataing an array from JsonObjects.<br>
+        @param <b>file</b> (String) - A path to a json file containig an array from JsonObjects.<br>
     </samp>
     <br>
     Example Json (if not required then optional):
 <pre><code>
 {
-	"id":"util",								#required- the intenral name
-	"x":-1,									#required- x postion in gui
+	"id":"util",								#required- the internal name
+	"x":-1,									#required- x position in gui
 	"y":0,									#required- y position in gui
-	"parents":["techtabel",...],						#the parent of this reaserch, can start wich "achievement." to add achievement as condition
-	"icon":{"name":"fp:spaceship", "meta":"<spaceship.IronStick>"},		#required- an item stack displayed as icon
+	"parents":["techtabel",...],						#the parent of this research, can start wich "achievement." to add achievement as condition
+	"icon":{"name":"fp:spaceship", "meta":"<spaceship.IronStick>"},		#required- an itemstack displayed as icon
 	"page": "base",								#the research page this research is on (base,story, chips, deco, logistic, energy, production, space, tools)
 	"enables":[{"name":"fp:spaceship", "meta":"<spaceship.IronStick>"},...],# item stacks that will craftable/useable after this is obtained by a player
-	"need":[],								# the itemsacks needed inside the researcher
-	"level": 3,								# a number representing the tier lvl of this
+	"need":[],								# the itemstacks needed inside the researcher
+	"level": 3,								# a number representing the tier lvl of this, only used for the color of the research-blueprint-item
 	"time": 8000,		
 	"neon": 80000,
 	"support": 256,
