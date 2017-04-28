@@ -1,1 +1,1 @@
-If you have any questions or suggestions simply open an Issue or PM me ([Curse](http://minecraft.curseforge.com/members/MCenderdragon), [Minecraftform](http://www.minecraftforum.net/members/MCenderdragon)).
+If you have any questions or suggestions simply open an Issue or PM me (MCenderdragon) at ([Curse](http://minecraft.curseforge.com/members/MCenderdragon), [Minecraftform](http://www.minecraftforum.net/members/MCenderdragon)).
