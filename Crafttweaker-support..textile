@@ -10,14 +10,14 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 <details>
     <summary><code>futurepack.assembly.add(<output>, [<input>])</code></summary>
     <samp>
-        @param output (ItemStack) - Main item returned.
-        @param input (ItemStack array) - List of items used in recipe.
+        @param <b>output</b> (ItemStack) - Main item returned.<br>
+        @param <b>input</b> (ItemStack array) - List of items used in recipe.<br>
     </samp>
 </details>
 <details>
     <summary><code>futurepack.assembly.remove(<input>)</code></summary>
     <samp>
-        @param output (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.
+        @param <b>output</b> (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
 </details>
  
@@ -28,14 +28,14 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 <details>
     <summary><code>futurepack.crushing.add(<output>, <input>)</code></summary>
     <samp>
-        @param output (ItemStack) - Main item returned.
-        @param input (ItemStack) - List of items used in recipe.
+        @param <b>output</b> (ItemStack) - Main item returned.<br>
+        @param <b>input</b> (ItemStack) - List of items used in recipe.<br>
     </samp>
 </details>
 <details>
     <summary><code>futurepack.crushing.remove(<input>)</code></summary>
     <samp>
-        @param output (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.
+        @param <b>output</b> (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
 </details>
  
@@ -46,14 +46,14 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 <details>
     <summary><code>futurepack.indsutrial.add(<output>, [<input>])</code></summary>
     <samp>
-        @param output (ItemStack) - Main item returned.
-        @param input (ItemStack array) - List of items used in recipe.
+        @param <b>output</b> (ItemStack) - Main item returned.<br>
+        @param <b>input</b> (ItemStack array) - List of items used in recipe.<br>
     </samp>
 </details>
 <details>
     <summary><code>futurepack.indsutrial.remove([<input>])</code></summary>
     <samp>
-        @param output (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.
+        @param <b>output</b> (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
 </details>
  
@@ -64,15 +64,15 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 <details>
     <summary><code>futurepack.neonindustrial.add(<output>, [<input>], <energy>)</code></summary>
     <samp>
-        @param output (ItemStack) - Main item returned.
-        @param input (ItemStack array) - List of items used in recipe.
-        @param energy (Integer) - Amount of energy used in recipe.
+        @param <b>output</b> (ItemStack) - Main item returned.<br>
+        @param <b>input</b> (ItemStack array) - List of items used in recipe.<br>
+        @param <b>energy</b> (Integer) - Amount of energy used in recipe.<br>
     </samp>
 </details>
 <details>
     <summary><code>futurepack.crushing.remove([<input>])</code></summary>
     <samp>
-        @param output (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.
+        @param <b>output</b> (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
 </details>
  
@@ -83,14 +83,14 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 <details>
     <summary><code>futurepack.zentrifuge.add([<output>], <input>, <energy>)</code></summary>
     <samp>
-        @param output (ItemStack array) - Main item returned.
-        @param input (ItemStack) - List of items used in recipe.
-        @param energy (Integer) - Amount of energy used in recipe.
+        @param <b>output</b> (ItemStack array) - Main item returned.<br>
+        @param <b>input</b> (ItemStack) - List of items used in recipe.<br>
+        @param <b>energy</b> (Integer) - Amount of energy used in recipe.<br>
     </samp>
 </details>
 <details>
     <summary><code>futurepack.zentrifuge.remove(<input>)</code></summary>
     <samp>
-        @param output (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.
+        @param <b>output</b> (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
 </details>
