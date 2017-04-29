@@ -126,9 +126,9 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 </code></pre>
 </details>
 <details>
-    <summary>*Adding description text to a research*</summary>
+    <summary>@Adding description text to a research@</summary>
     <samp>
-       For the text is searched under ./mods/futurepack/lang/<lang>/<research>.json for example ./mods/futurepack/lang/en_US/basics.json. For the format of the Text jsons just look in our "language repository":https://github.com/Wugand/FuturePack-Language
+       Futurepack searches for .json files under ./mods/futurepack/lang/[language]/[research].json. A example can be located at ./mods/futurepack/lang/en_US/basics.json. For formating help take a look in Futurepack's "Language Repository":https://github.com/Wugand/FuturePack-Language for more infromation.
     </samp>
 </details>
 ---
