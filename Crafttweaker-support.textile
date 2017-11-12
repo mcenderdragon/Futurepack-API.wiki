@@ -44,14 +44,14 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Industrial Furnace*
  
 <details>
-    <summary><code>futurepack.indsutrial.add(<output>, [<input>])</code></summary>
+    <summary><code>futurepack.industrial.add(<output>, [<input>])</code></summary>
     <samp>
         @param <b>output</b> (ItemStack) - Main item returned.<br>
         @param <b>input</b> (ItemStack array) - List of items used in recipe.<br>
     </samp>
 </details>
 <details>
-    <summary><code>futurepack.indsutrial.remove([<input>])</code></summary>
+    <summary><code>futurepack.industrial.remove([<input>])</code></summary>
     <samp>
         @param <b>output</b> (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
@@ -70,7 +70,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
     </samp>
 </details>
 <details>
-    <summary><code>futurepack.crushing.remove([<input>])</code></summary>
+    <summary><code>futurepack.neonindustrial.remove([<input>])</code></summary>
     <samp>
         @param <b>output</b> (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
