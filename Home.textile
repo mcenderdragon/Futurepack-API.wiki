@@ -2,4 +2,8 @@
 
 ---
 
+Fanmade Wiki: http://futurepack-minecraft-mod.wikia.com/wiki/Futurepack_Minecraft_mod_Wiki
+
+---
+
 For more information visit "Blocks":https://github.com/mcenderdragon/Futurepack-API/wiki/Blocks, "Items":https://github.com/mcenderdragon/Futurepack-API/wiki/Items, "Research":https://github.com/mcenderdragon/Futurepack-API/wiki/Research, and "Crafttweaker support":https://github.com/mcenderdragon/Futurepack-API/wiki/Crafttweaker-support.
