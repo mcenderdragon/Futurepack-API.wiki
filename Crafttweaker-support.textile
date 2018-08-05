@@ -8,7 +8,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Assembly Table*
  
 <details>
-    <summary><code>futurepack.assembly.add(<id>, <output>, [<input>])</code></summary>
+    <summary><code>mods.futurepack.assembly.add(<id>, <output>, [<input>])</code></summary>
     <samp>
         @param <b>id</b> (String) - a unique name for this recipe. since 26.3.131<br>
         @param <b>output</b> (ItemStack) - Main item returned.<br>
@@ -16,7 +16,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
     </samp>
 </details>
 <details>
-    <summary><code>futurepack.assembly.remove(<input>)</code></summary>
+    <summary><code>mods.futurepack.assembly.remove(<input>)</code></summary>
     <samp>
         @param <b>output</b> (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
@@ -27,7 +27,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Crusher*
  
 <details>
-    <summary><code>futurepack.crushing.add(<output>, <input>)</code></summary>
+    <summary><code>mods.futurepack.crushing.add(<output>, <input>)</code></summary>
     <samp>
         @param <b>output</b> (ItemStack) - Main item returned.<br>
         @param <b>input</b> (ItemStack) - List of items used in recipe.<br>
@@ -45,7 +45,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Industrial Furnace*
  
 <details>
-    <summary><code>futurepack.industrial.add(<id>, <output>, [<input>])</code></summary>
+    <summary><code>mods.futurepack.industrial.add("id", <output>, [<input>])</code></summary>
     <samp>
         @param <b>id</b> (String) - a unique name for this recipe. since 26.3.131<br>
         @param <b>output</b> (ItemStack) - Main item returned.<br>
@@ -53,7 +53,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
     </samp>
 </details>
 <details>
-    <summary><code>futurepack.industrial.remove([<input>])</code></summary>
+    <summary><code>mods.futurepack.industrial.remove([<input>])</code></summary>
     <samp>
         @param <b>output</b> (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
@@ -64,7 +64,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Industrial Neon Furnace*
  
 <details>
-    <summary><code>futurepack.neonindustrial.add(<id>, <output>, [<input>], <energy>)</code></summary>
+    <summary><code>mods.futurepack.neonindustrial.add("id", <output>, [<input>], <energy>)</code></summary>
     <samp>
         @param <b>id</b> (String) - a unique name for this recipe. since 26.3.131<br>
         @param <b>output</b> (ItemStack) - Main item returned.<br>
@@ -73,7 +73,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
     </samp>
 </details>
 <details>
-    <summary><code>futurepack.neonindustrial.remove([<input>])</code></summary>
+    <summary><code>mods.futurepack.neonindustrial.remove([<input>])</code></summary>
     <samp>
         @param <b>output</b> (ItemStack array) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
@@ -84,7 +84,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Centrifuge*
  
 <details>
-    <summary><code>futurepack.zentrifuge.add([<output>], <input>, <energy>)</code></summary>
+    <summary><code>mods.futurepack.zentrifuge.add([<output>], <input>, <energy>)</code></summary>
     <samp>
         @param <b>output</b> (ItemStack array) - Main item returned.<br>
         @param <b>input</b> (ItemStack) - List of items used in recipe.<br>
@@ -92,7 +92,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
     </samp>
 </details>
 <details>
-    <summary><code>futurepack.zentrifuge.remove(<input>)</code></summary>
+    <summary><code>mods.futurepack.zentrifuge.remove(<input>)</code></summary>
     <samp>
         @param <b>output</b> (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
@@ -103,7 +103,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Researches* (24.2.145 and above)
 
 <details>
-    <summary><code>futurepack.research.addResearchFile(<file>)</code></summary>
+    <summary><code>mods.futurepack.research.addResearchFile(<file>)</code></summary>
     <samp>
         @param <b>file</b> (String) - A path to a json file containig an array from JsonObjects.<br>
     </samp>
