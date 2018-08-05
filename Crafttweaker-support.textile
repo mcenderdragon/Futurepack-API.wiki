@@ -8,7 +8,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Assembly Table*
  
 <details>
-    <summary><code>mods.futurepack.assembly.add(<id>, <output>, [<input>])</code></summary>
+    <summary><code>mods.futurepack.assembly.add("id", <output>, [<input>])</code></summary>
     <samp>
         @param <b>id</b> (String) - a unique name for this recipe. since 26.3.131<br>
         @param <b>output</b> (ItemStack) - Main item returned.<br>
