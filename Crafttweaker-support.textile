@@ -34,7 +34,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
     </samp>
 </details>
 <details>
-    <summary><code>futurepack.crushing.remove(<input>)</code></summary>
+    <summary><code>mods.futurepack.crushing.remove(<input>)</code></summary>
     <samp>
         @param <b>output</b> (ItemStack) - Primary input of recipe being removed.  Will remove all recipes with this input.<br>
     </samp>
