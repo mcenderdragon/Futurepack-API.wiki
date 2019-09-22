@@ -49,7 +49,7 @@ Every item has the following functions:
 ### public int getMaxDurability();
 > returns The max amount of damage this tool can take, if 0 then this item is not damageable
 
-# Helpers:
+# Global Variables:
 ## helper_tags (accesable from Script)
 
 ### public boolean hasTag(IItem iitem, String res)
@@ -66,3 +66,8 @@ Every item has the following functions:
 
 ### public Set<ResourceLocation> getTags(IItem iitem)
 > returns all tags associated with this item
+
+## game_version
+## futurepack_version
+## game_name
+## modlist
