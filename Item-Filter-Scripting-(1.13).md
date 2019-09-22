@@ -12,7 +12,6 @@ function  transferItemCallback(item)
     //this is just a callbakc for every item transfered
 }
 ```
-
 ## IItem Object
 Every item has the following functions:
 
