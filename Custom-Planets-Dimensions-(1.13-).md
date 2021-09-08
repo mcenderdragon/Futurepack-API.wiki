@@ -1,7 +1,8 @@
 1.13 added Dtapacks and sinc enobody ever used the API (you should all feel bad) its possible to do most of the stuff the API can via datapacks & jsons.
 
-And example is here: https://github.com/mcenderdragon/Futurepack-API/blob/1.16/nether%20dimension.zip
-
+And example is here:
+- nether: https://github.com/mcenderdragon/Futurepack-API/blob/1.16/nether%20dimension.zip
+- AR space: https://github.com/mcenderdragon/Futurepack-API/blob/1.16/advanced%20rocketry%20space%20as%20planet.zip
 this registers the nether as a planet you can jump to, and adds a recipe to craft the coordinates.
 
 # The Planet json
