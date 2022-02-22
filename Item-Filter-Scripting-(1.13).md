@@ -4,7 +4,7 @@ You can use JavaScript to create advancet item filters which can do tons of stuf
 ```
 function filterItem(item)
 {
-    return item.name == "minecraft:stick";
+    return item.getRegisteredName() == "minecraft:stick";
 }
 
 function  transferItemCallback(item)
