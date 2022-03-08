@@ -84,11 +84,11 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Centrifuge*
  
 <details>
-    <summary><code>mods.futurepack.zentrifuge.add([<output>], <input>, <energy>)</code></summary>
+    <summary><code>mods.futurepack.zentrifuge.add([<output>], <input>, <support>)</code></summary>
     <samp>
         @param <b>output</b> (ItemStack array) - Main item returned.<br>
         @param <b>input</b> (ItemStack) - List of items used in recipe.<br>
-        @param <b>energy</b> (Integer) - Amount of energy used in recipe.<br>
+        @param <b>support</b> (Integer) - Amount of support used in recipe.<br>
     </samp>
 </details>
 <details>
