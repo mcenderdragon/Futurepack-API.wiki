@@ -64,12 +64,12 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 *Industrial Neon Furnace*
  
 <details>
-    <summary><code>mods.futurepack.neonindustrial.add("id", <output>, [<input>], <energy>)</code></summary>
+    <summary><code>mods.futurepack.neonindustrial.add("id", <output>, [<input>], <support>)</code></summary>
     <samp>
         @param <b>id</b> (String) - a unique name for this recipe. since 26.3.131<br>
         @param <b>output</b> (ItemStack) - Main item returned.<br>
         @param <b>input</b> (ItemStack array) - List of items used in recipe.<br>
-        @param <b>energy</b> (Integer) - Amount of energy used in recipe.<br>
+        @param <b>support</b> (Integer) - Amount of supportused in recipe.<br>
     </samp>
 </details>
 <details>
