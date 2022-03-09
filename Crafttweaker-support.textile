@@ -1,7 +1,5 @@
-*Futurepack natively supports "CraftTweaker":https://minecraft.curseforge.com/projects/crafttweaker in Futurepack 24.2.218 and above.  Click to expand the documentation for each device.*
- 
-Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge.com/projects/mtlib to work properly.
- 
+*Futurepack natively supports "CraftTweaker":https://minecraft.curseforge.com/projects/crafttweaker in Futurepack 24.2.218 and above.  Click to expand the documentation for each device. Readded in 1.17 31.1.x *
+
 ---
  
  
@@ -101,6 +99,7 @@ Newer versions of CraftTweaker also require "MTLib":https://minecraft.curseforge
 ---
 
 *Researches* (24.2.145 and above)
+for *Researches* (31.1.x and above) see "CT/Research":https://github.com/mcenderdragon/Futurepack-API/wiki/Crafttweaker-support-Research
 
 <details>
     <summary><code>mods.futurepack.research.addResearchFile(<file>)</code></summary>
