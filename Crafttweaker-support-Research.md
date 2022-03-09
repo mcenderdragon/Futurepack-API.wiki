@@ -1,0 +1,75 @@
+*Since 32.1.x / 1.17 (maybe I will do a backport to 1.16 then also there)*
+
+--- 
+
+<details>
+    <summary><code>mods.futurepack.research.getResearch("name")</code></summary>
+    <samp>
+        This gets you a registered research<br>
+        @param <b>name</b> (String) - The research name, eg futurepack:techtable .<br>
+        @return The Research Object.<br>
+    </samp>
+</details>
+<details>
+    <summary><code>mods.futurepack.research.createResearch("name", x, y, icon, page)</code></summary>
+    <samp>
+        Creates a new research<br>
+        @param <b>name</b> (String) - The research name, eg futurepack:techtable.<br>
+        @param <b>x</b> (int) - the X position of the research on the page.<br>
+        @param <b>y</b> (int) - the Y positiob of the research on the page.<br>
+        @param <b>icon</b> (IItemStack) - the ItemStack used as an icon to display.<br>
+        @param <b>page</b> (ResearchPage) - The Page this research is on the ine e-Scanner.<br>
+        @return The Research Object
+    </samp>
+</details>
+<details>
+    <summary><code>mods.futurepack.research.getOrCreateResearchPage("name")</code></summary>
+    <samp>
+        Gets or creates a new Researchpage object<br>
+        @param <b>name</b> (String) - The research page name, eg futurepack:story.<br>
+        @return The ResearchPage Object
+    </samp>
+</details>
+
+---
+
+## Research Object
+```
+setParents(String[] p)
+public void setGrandparents(String[] p) //advancements
+public void setEnabled(IItemStack[] it) //the items this research unlocks
+public void setNeeded(IIngredient[] it) //the items needed to research this in the researcher
+public String[] getParents() //returns the needed researches to unlock this
+public String[] getGrandparents() //returns the needed advancements to unlock this
+public String getTranslationKey() 
+public String getName()
+public int getX()
+public int getY()
+public IItemStack[] getEnables() //returns the items this research unlocks
+public int getExpLvl() //the amount of XP needed for this research
+public int getSupport() //amount of SP needed for this research
+public int getNeonenergie()//amount of NE needed for this research
+public int getTime()//amount of time in ticks needed for this research
+public int getTecLevel()//the tec level this research is 
+public String getBackground()//the baground icon
+public boolean isVisible(boolean hasRes, boolean canRes)
+public String getDomain()
+public String toString()
+public String toFullString()
+public void setRewards(IItemStack[] it) //set teh reward players will get when researching this
+public ItemStack[] getRewards()//get teh reward players will get when researching this
+```
+## ResearchPage Object
+```
+@ZenCodeType.Method
+public void setIcon(ItemStack it) //sets the icon displayed for this page
+public void setHidden(boolean v) //weather or not this page should be hidden when no researchers are unlocked
+public boolean isHidden() //returns if this page is hidden
+public String getTranslationKey() 
+public String getLocalizedName()
+public String getBackground()//the resoarceLocation to the background image
+public ResearchWrapper[] getEntries()//all researches on this page
+public int getWidth()
+public int getHeight()
+public String toString()
+```
