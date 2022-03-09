@@ -1,4 +1,4 @@
-*Futurepack natively supports "CraftTweaker":https://minecraft.curseforge.com/projects/crafttweaker in Futurepack 24.2.218 and above.  Click to expand the documentation for each device. Readded in 1.17 31.1.x *
+*Futurepack natively supports "CraftTweaker":https://minecraft.curseforge.com/projects/crafttweaker in Futurepack 24.2.218 and above.  Click to expand the documentation for each device. Readded in 1.17 31.1.x*
 
 ---
  
