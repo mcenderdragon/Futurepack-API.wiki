@@ -14,11 +14,11 @@
     <summary><code>mods.futurepack.research.createResearch("name", x, y, icon, page)</code></summary>
     <samp>
         Creates a new research<br>
-        @param <b>name</b> (String) - The research name, eg futurepack:techtable.<br>
+        @param <b>name</b> (String) - The research name, eg "futurepack:techtable".<br>
         @param <b>x</b> (int) - the X position of the research on the page.<br>
         @param <b>y</b> (int) - the Y positiob of the research on the page.<br>
         @param <b>icon</b> (IItemStack) - the ItemStack used as an icon to display.<br>
-        @param <b>page</b> (ResearchPage) - The Page this research is on the ine e-Scanner.<br>
+        @param <b>page</b> (ResearchPage) - The Page this research is on the in the e-Scanner.<br>
         @return The Research Object
     </samp>
 </details>
@@ -26,7 +26,7 @@
     <summary><code>mods.futurepack.research.getOrCreateResearchPage("name")</code></summary>
     <samp>
         Gets or creates a new Researchpage object<br>
-        @param <b>name</b> (String) - The research page name, eg futurepack:story.<br>
+        @param <b>name</b> (String) - The research page name, eg "futurepack:story".<br>
         @return The ResearchPage Object
     </samp>
 </details>
@@ -61,7 +61,6 @@ public ItemStack[] getRewards()//get teh reward players will get when researchin
 ```
 ## ResearchPage Object
 ```
-@ZenCodeType.Method
 public void setIcon(ItemStack it) //sets the icon displayed for this page
 public void setHidden(boolean v) //weather or not this page should be hidden when no researchers are unlocked
 public boolean isHidden() //returns if this page is hidden
