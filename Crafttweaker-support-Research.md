@@ -46,11 +46,18 @@ public String getName()
 public int getX()
 public int getY()
 public IItemStack[] getEnables() //returns the items this research unlocks
+
 public int getExpLvl() //the amount of XP needed for this research
 public int getSupport() //amount of SP needed for this research
 public int getNeonenergie()//amount of NE needed for this research
 public int getTime()//amount of time in ticks needed for this research
 public int getTecLevel()//the tec level this research is 
+public void setExpLvl(int xp)
+public void setSupport(int sp)
+public void setNeonenergie(int ne)
+public void setTime(int ticks)
+public void setTecLevel(int lvl)
+
 public String getBackground()//the baground icon
 public boolean isVisible(boolean hasRes, boolean canRes)
 public String getDomain()
