@@ -79,3 +79,33 @@ public int getWidth()
 public int getHeight()
 public String toString()
 ```
+
+## Example
+
+```
+mods.futurepack.crushing.add(<item:minecraft:beef>, <item:minecraft:diamond>);
+
+//for mroe info see https://github.com/mcenderdragon/Futurepack-API/wiki/Crafttweaker-support-Research
+
+var page = mods.futurepack.research.getOrCreateResearchPage("page2");
+page.setIcon(<item:minecraft:diamond>);
+
+
+var res = mods.futurepack.research.createResearch("test:test_a", 1, 1, <item:minecraft:nether_star>, page);
+
+var resB = mods.futurepack.research.createResearch("test:test_b", 1, 3, <item:minecraft:redstone>, page);
+
+resB.setParents([res.getName()]);
+
+res.setEnabled([<item:minecraft:diamond>, <item:minecraft:diamond_sword>]);
+res.setNeeded([<item:minecraft:redstone>, <item:minecraft:stick>]);
+
+res.setTime(1000);
+res.setNeonenergie(400);
+
+res.setGrandparents(["futurepack:tyros"]);
+```
+Result:
+
+![](https://cdn.discordapp.com/attachments/712612283531919360/1027265488021110864/unknown.png)
+![](https://cdn.discordapp.com/attachments/712612283531919360/1027265581684105326/unknown.png)
