@@ -65,6 +65,8 @@ public String toString()
 public String toFullString()
 public void setRewards(IItemStack[] it) //set teh reward players will get when researching this
 public ItemStack[] getRewards()//get teh reward players will get when researching this
+public String[] getAspects()
+public void setAspects(String[] aspects) //accepted aspects are: "geologie","chemie","tierhaltung","logistik","metallurgie","biologie","morphologie","neonenergie","energieverbindung","thermodynamic","maschinenbau","hydraulic"
 ```
 ## ResearchPage Object
 ```
